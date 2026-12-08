@@ -27,7 +27,7 @@ param ownSignin bool = false
 @description('Where people who are not signed in are sent: cognito (trial: own sign-in only at /signin) or local.')
 param signinDefault string = 'cognito'
 param signinIssuer string = 'https://mycroft.demeisen.io'
-param crmRedirectUris string = 'https://crm.demeisen.io/,https://crm.demeisen.io/crm/,https://mycroft.demeisen.io/crm/'
+param crmRedirectUris string = 'https://crm.demeisen.io/,https://crm.demeisen.io/m/,https://crm.demeisen.io/crm/,https://mycroft.demeisen.io/crm/'
 @description('The address people see for sign-in and setup links (the front door also serves the sign-in pages there)')
 param signinUrl string = 'https://crm.demeisen.io'
 // Contract review (contracts/): the Claude API key, from Key Vault secret anthropic-api-key. Without it, documents
